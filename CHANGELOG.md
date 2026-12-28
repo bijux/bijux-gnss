@@ -9,6 +9,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#176](https://github.com/bijux/bijux-gnss/pull/176) — standards and dependency adoption
+
+- Adopt accepted GitHub Std revision `0721b9104440e8df231d24d854c225fffd0a19ae` for shared runtime, governance and documentation assets, including current diagram and action dependencies.
+- Refresh the Rust workspace dependency proposals, including `walkdir`, `jsonschema`, `serde_json` and `url`; validation and advisory readback remain in progress.
+
 ### Changed
 
 - Qualify TOML 1.2.0 parser and writer dependencies and consume accepted Ruby
