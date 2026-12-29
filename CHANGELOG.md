@@ -9,6 +9,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#188](https://github.com/bijux/bijux-gnss/pull/188) — publish through the UI-owned workflow
+
+- Select the accepted UI source for documentation publication and source capture.
+- The generated deployment workflow refresh and hosted publication verification remain pending.
+
 ### [#187](https://github.com/bijux/bijux-gnss/pull/187) — retained UI source verification
 
 - Adopt accepted UI `b430c5cfde672e3c6cbf3be082297d00f38c2738` and refresh projection provenance.
