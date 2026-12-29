@@ -9,7 +9,7 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
-### [#185](https://github.com/bijux/bijux-gnss/pull/185) — use UI-owned documentation sources
+### [#186](https://github.com/bijux/bijux-gnss/pull/186) — restore current-head review checks\n\n- Adopt accepted Std `29f34aa70f2c8500127cd5b3e27f457f651e0530` for review and reporting.\n- Verify generated governance and checksums; the new review producer requires post-merge verification.\n\n### [#185](https://github.com/bijux/bijux-gnss/pull/185) — use UI-owned documentation sources
 
 - Materialize the pinned UI source for local documentation commands and publication.
 - Consume accepted Std `6fda9837415a5faa236382e172e82be6af928546` and remove the redundant vendored UI tree.
