@@ -9,6 +9,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#187](https://github.com/bijux/bijux-gnss/pull/187) — retained UI source verification
+
+- Adopt accepted UI `b430c5cfde672e3c6cbf3be082297d00f38c2738` and refresh projection provenance.
+- Verify the retained source offline after authenticated materialization; publication still requires online verification.
+
 ### [#186](https://github.com/bijux/bijux-gnss/pull/186) — restore current-head review checks
 
 - Adopt accepted Std `29f34aa70f2c8500127cd5b3e27f457f651e0530` for review and reporting.
