@@ -3,7 +3,7 @@ BIJUX_STD_UPDATE_SCRIPT ?= .bijux/shared/bijux-checks/update-bijux-std.sh
 BIJUX_STD_PIN_FILE ?= .github/standards/bijux-std.sha
 BIJUX_STD_REF ?= $(strip $(shell cat "$(BIJUX_STD_PIN_FILE)"))
 BIJUX_STD_GIT_URL ?= https://github.com/bijux/bijux-std.git
-BIJUX_STD_CAPABILITIES ?= docs rust
+BIJUX_STD_CHECK_CAPABILITIES ?= $(if $(filter undefined,$(origin BIJUX_STD_CAPABILITIES)),rust,$(BIJUX_STD_CAPABILITIES))
 BIJUX_STD_UPDATE_CHANNEL ?= branch
 BIJUX_STD_TAG_PATTERN ?= v*
 BIJUX_STD_PYCACHE_DIR ?= artifacts/bijux-std/pycache
@@ -13,7 +13,7 @@ BIJUX_STD_PYCACHE_DIR ?= artifacts/bijux-std/pycache
 bijux-std-checks: ## Verify shared directories match bijux-std
 	@mkdir -p "$(BIJUX_STD_PYCACHE_DIR)"
 	@PYTHONPYCACHEPREFIX="$(abspath $(BIJUX_STD_PYCACHE_DIR))" \
-		BIJUX_STD_CAPABILITIES="$(BIJUX_STD_CAPABILITIES)" \
+		BIJUX_STD_CAPABILITIES="$(BIJUX_STD_CHECK_CAPABILITIES)" \
 		BIJUX_STD_REF="$(BIJUX_STD_REF)" \
 		BIJUX_STD_GIT_URL="$(BIJUX_STD_GIT_URL)" \
 		BIJUX_STD_STRICT_REMOTE=1 \
@@ -23,7 +23,7 @@ bijux-std-checks: ## Verify shared directories match bijux-std
 bijux-std-update: ## Update shared directories from bijux-std
 	@mkdir -p "$(BIJUX_STD_PYCACHE_DIR)"
 	@PYTHONPYCACHEPREFIX="$(abspath $(BIJUX_STD_PYCACHE_DIR))" \
-		BIJUX_STD_CAPABILITIES="$(BIJUX_STD_CAPABILITIES)" \
+		$(if $(filter undefined,$(origin BIJUX_STD_CAPABILITIES)),,BIJUX_STD_CAPABILITIES="$(BIJUX_STD_CAPABILITIES)") \
 		BIJUX_STD_REF="$(BIJUX_STD_REF)" \
 		BIJUX_STD_GIT_URL="$(BIJUX_STD_GIT_URL)" \
 		BIJUX_STD_UPDATE_CHANNEL="$(BIJUX_STD_UPDATE_CHANNEL)" \

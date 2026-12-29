@@ -13,7 +13,7 @@ DOCS_PYCACHE_DIR ?= artifacts/docs/pycache
 DOCS_HOST ?= 127.0.0.1
 DOCS_PORT ?= 8000
 SITE_URL ?= https://bijux.io/bijux-gnss/
-TABLE_GUARD ?= .bijux/shared/bijux-docs/tooling/quality/markdown_table_guard.py
+TABLE_GUARD ?= $(BIJUX_UI_ROOT)/v1/shared/bijux-docs/tooling/quality/markdown_table_guard.py
 SITE_ICONS_DIR ?= docs/assets/site-icons
 ROOT_COMPAT_ICONS ?= favicon.ico apple-touch-icon.png apple-touch-icon-precomposed.png
 
@@ -34,7 +34,7 @@ BIJUX_HELP_docs-install := Install the documentation toolchain under artifacts
 BIJUX_HELP_docs-serve := Serve the GNSS documentation site locally
 
 ##@ Documentation
-docs-require: ## Verify documentation build inputs and tools
+docs-require: bijux-ui-source ## Verify documentation build inputs and tools
 	@test -f "$(MKDOCS_CFG)" || (echo "ERROR: missing $(MKDOCS_CFG)" && exit 1)
 	@test -f "$(DOCS_REQUIREMENTS)" || (echo "ERROR: missing $(DOCS_REQUIREMENTS)" && exit 1)
 	@test -n "$(PYTHON_BIN)" || (echo "ERROR: install python3 to validate documentation" && exit 1)
