@@ -9,6 +9,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#182](https://github.com/bijux/bijux-gnss/pull/182) — Rust schema and error dependencies
+
+- Update `jsonschema` to 0.67.0 and `thiserror` to 2.0.27 in the locked workspace graph.
+- Verify workspace compilation with the repository-pinned Rust toolchain; GitHub checks remain in progress.
+
 ### [#181](https://github.com/bijux/bijux-gnss/pull/181) — shared dependency standards
 
 - Adopt accepted Std `85c95e0f936d10bfec6962a1cc756dfcbcf99388` for the existing documentation and Rust capabilities, including updated shared action dependencies.
