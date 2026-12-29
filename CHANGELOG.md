@@ -9,6 +9,12 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#183](https://github.com/bijux/bijux-gnss/pull/183) — publish documentation from UI
+
+- Select the accepted UI v1 renderer for GNSS documentation publication.
+- Refresh shared standards while retaining the historical documentation source pin.
+- Qualify the GNSS documentation build and publication checks without deployment.
+
 ### [#184](https://github.com/bijux/bijux-gnss/pull/184) — shared workflow dependency standards
 
 - Consume accepted Std workflow and runtime components, including Ruby Setup v1.353.0.
