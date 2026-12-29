@@ -9,6 +9,12 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#185](https://github.com/bijux/bijux-gnss/pull/185) — use UI-owned documentation sources
+
+- Materialize the pinned UI source for local documentation commands and publication.
+- Consume accepted Std `6fda9837415a5faa236382e172e82be6af928546` and remove the redundant vendored UI tree.
+- Verify the strict documentation build and shared standards checks locally.
+
 ### [#183](https://github.com/bijux/bijux-gnss/pull/183) — publish documentation from UI
 
 - Select the accepted UI v1 renderer for GNSS documentation publication.
