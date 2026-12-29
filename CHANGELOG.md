@@ -15,6 +15,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 - Refresh shared standards while retaining the historical documentation source pin.
 - Qualify the GNSS documentation build and publication checks without deployment.
 
+### [#184](https://github.com/bijux/bijux-gnss/pull/184) — shared workflow dependency standards
+
+- Consume accepted Std workflow and runtime components, including Ruby Setup v1.353.0.
+- Preserve the separately pinned documentation standard.
+
 ### [#182](https://github.com/bijux/bijux-gnss/pull/182) — Rust schema and error dependencies
 
 - Update `jsonschema` to 0.67.0 and `thiserror` to 2.0.27 in the locked workspace graph.
