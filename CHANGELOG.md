@@ -9,6 +9,11 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 
 ## Unreleased
 
+### [#181](https://github.com/bijux/bijux-gnss/pull/181) — shared dependency standards
+
+- Adopt accepted Std `85c95e0f936d10bfec6962a1cc756dfcbcf99388` for the existing documentation and Rust capabilities, including updated shared action dependencies.
+- Refresh generated governance, both source pins and managed checksums; GitHub validation remains in progress.
+
 ### [#176](https://github.com/bijux/bijux-gnss/pull/176) — standards and dependency adoption
 
 - Adopt accepted GitHub Std revision `0721b9104440e8df231d24d854c225fffd0a19ae` for shared runtime, governance and documentation assets, including current diagram and action dependencies.
