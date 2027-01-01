@@ -12,6 +12,7 @@ This project adheres to [Semantic Versioning](https://semver.org) and the
 ### [#189](https://github.com/bijux/bijux-gnss/pull/189) — GNSS publication route verification
 
 - Require the selected navigation and core deep links to match the admitted bundle, search index and sitemap.
+- Adopt the accepted standards revision that preserves the selected UI source evidence during verification.
 - Keep the live deployment and supported recovery route pending their separate verification.
 
 ### [#188](https://github.com/bijux/bijux-gnss/pull/188) — publish through the UI-owned workflow
