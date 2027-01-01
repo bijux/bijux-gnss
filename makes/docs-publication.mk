@@ -25,3 +25,5 @@ gh-docs-build: bijux-ui-source ## Build and qualify the exact production documen
 
 gh-docs-verify: bijux-ui-source ## Reconstruct accepted source and verify the publication artifact
 	@SITE_URL="$(DOCS_PUBLICATION_SITE_URL)" "$(DOCS_PUBLICATION_PYTHON)" "$(DOCS_PUBLICATION_BUILDER)" verify
+	@"$(DOCS_PUBLICATION_PYTHON)" -B -m unittest discover -s configs/docs/tests -p 'test_*.py'
+	@"$(DOCS_PUBLICATION_PYTHON)" -B configs/docs/verify_publication_routes.py --site-dir "$(DOCS_PUBLICATION_SITE_DIR)" --manifest artifacts/website-security/publication.json
